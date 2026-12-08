@@ -30,8 +30,8 @@
 
 ```bash
 # 安装
-git clone https://github.com/tlyssd/-product-construction.git
-cd -- -product-construction/checkin-product-designer
+git clone https://github.com/tlyssd/product-design-skills.git
+cd product-design-skills/checkin-product-designer
 ./install.sh
 ```
 
