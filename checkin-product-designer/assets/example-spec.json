@@ -1,0 +1,77 @@
+{
+  "title": "断点验证 · 三屏",
+  "intro": "验证 build_mock.py 能正确编译出图。三屏分别对应 D0 首次打开、D2 断签、D4 满级。",
+  "screens": [
+    {
+      "status": "07:12",
+      "eyebrow": "12月7日 · 周一 · 第 1 天",
+      "h1": "先种一件小事",
+      "art": {
+        "type": "sprout"
+      },
+      "sheetHeight": 402,
+      "sheetTitle": "从这三件里选一件",
+      "sheetSub": "不用规划全年。选一件今天就能做完的，做完才算。",
+      "body": "<div class=\"opt on\"><div class=\"rd\"></div><div><div class=\"o-t\">每天读 20 页书</div><div class=\"o-s\">约 25 分钟 · 适合晚上</div></div></div><div class=\"opt\"><div class=\"rd\"></div><div><div class=\"o-t\">每天走 6000 步</div><div class=\"o-s\">约 40 分钟 · 会算进手机健康数据</div></div></div><div class=\"opt\"><div class=\"rd\"></div><div><div class=\"o-t\">每天早睡 30 分钟</div><div class=\"o-s\">到点提醒 · 不用做任何事</div></div></div>",
+      "primary": "种下它",
+      "secondary": [
+        "我想自己写一件"
+      ],
+      "caption": {
+        "title": "D0 · 第一次打开",
+        "text": "没有统计、没有空环、没有 0 天连续。整屏只有一个决定。",
+        "risk": "不这么做：新用户看到满屏空表格，30 秒内退出。"
+      }
+    },
+    {
+      "status": "07:26",
+      "eyebrow": "12月9日 · 周三",
+      "h1": "今天，一件事",
+      "note": "13 天 · 昨天没记",
+      "art": {
+        "type": "tree",
+        "seed": 20261207,
+        "leaves": 49,
+        "hollowTop": true
+      },
+      "sheetHeight": 398,
+      "sheetTitle": "树还在，叶子一片没掉",
+      "sheetSub": "昨天只是没记录。已经长出来的部分不会收回去，<b>这是刻意的</b>。",
+      "body": "<div class=\"wk\"><div class=\"dots\"><div class=\"d full\"></div><div class=\"d full\"></div><div class=\"d full\"></div><div class=\"d broke\"></div><div class=\"d today\"></div><div class=\"d broke\"></div><div class=\"d broke\"></div></div><span class=\"lg\">实心已完成 · 空心未到</span></div><div class=\"divider\"></div>",
+      "primary": "从 3 分钟开始",
+      "secondary": [
+        "按原来的 25 分钟",
+        "看看昨天"
+      ],
+      "caption": {
+        "title": "D2 · 断签那天",
+        "text": "主动作是把门槛降到 3 分钟，不是催他补上。补签放次要位置，不补也不惩罚。",
+        "risk": "不这么做：清零机制让用户在第 14 天放弃。"
+      }
+    },
+    {
+      "status": "21:04",
+      "eyebrow": "2027 年 2 月 · 第 64 天",
+      "h1": "第一棵，长满了",
+      "note": "98 片叶子",
+      "art": {
+        "type": "forest",
+        "seed": 20261207,
+        "leaves": 49
+      },
+      "sheetHeight": 382,
+      "sheetTitle": "它现在是你的森林里的第一棵",
+      "sheetSub": "叶子已经长满，不会再多了。它会一直留在这儿，作为你去年冬天做完了一件小事的证据。",
+      "body": "<div class=\"milestone\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" style=\"flex:0 0 20px;margin-top:1px\"><circle cx=\"10\" cy=\"10\" r=\"9\" fill=\"none\" stroke=\"#B4653A\" stroke-width=\"1.4\"/><path d=\"M10 5.4v5l3.2 1.9\" stroke=\"#B4653A\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\"/></svg><div><div class=\"mt\">第二棵不从零开始</div><div class=\"ms\">它会直接是「已经连续 64 天的人」的起点，比你第一次种的时候大得多。</div></div></div>",
+      "primary": "种第二棵",
+      "secondary": [
+        "先不种，回去看看这棵"
+      ],
+      "caption": {
+        "title": "D4 · 长满之后",
+        "text": "树满不是终点，是转成森林。旧的保留成证据，新的继承当前水平。",
+        "risk": "不这么做：三个月后用户没有下一个目标。"
+      }
+    }
+  ]
+}

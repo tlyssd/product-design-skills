@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# 生成物
+*.png
+*.html
+!assets/*.html
+design.html
+out/
+
+# 系统
+.DS_Store
+Thumbs.db
+._*
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志
+*.log
+
+# 临时
+tmp/
+temp/
